@@ -9,7 +9,7 @@ These are the packages within the project.
 
 * [[FileReader|FileReader]]
 * [[Main|Main]]
-* [[agilenlp.TestHarness|TestHarness]]
+* [[TestHarness|agilenlp.TestHarness]]
 * [[Token|Token]]
 * [[resources|resources]]
 
