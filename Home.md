@@ -15,8 +15,10 @@
 ### Packages
 These are the packages within the project.
 
-* [[agilenlp|agilenlp]]
-* [[agilenlp.TestHarness|agilenlp.TestHarness]]
+* [[FileReader|FileReader]]
+* [[Main|Main]]
+* [[TestHarness|TestHarness]]
+* [[Token|Token]]
 * [[resources|resources]]
 
 ### Purpose  
