@@ -1,6 +1,5 @@
 **Files in this package**
 
-* [[MrMovieLogo.java|MrMovieLogo.java]]
 * [[PlotSummary.java|PlotSummary.java]]
 * [[TVTropeCluster.java|TVTropeCluster.java]]
 * [[Token.java|Token.java]]
