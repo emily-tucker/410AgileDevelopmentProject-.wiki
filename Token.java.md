@@ -1,0 +1,1 @@
+This class contains a word and its type. In this case, our type will be its part of speech.
