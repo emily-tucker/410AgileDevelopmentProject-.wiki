@@ -5,4 +5,6 @@ These are the resources the project needs. Here you will see .tsv files and othe
 
 * [[MrMovieLogo.java|MrMovieLogo.java]]
 
-* [[Goonies Synopsis Appositive Phrases|goonies_synopsis_appositive_phrases.docx]]
+**Grammar Resources**
+
+* [[Goonies Synopsis Appositive Phrases|Goonies Synopsis Appositive Phrases]]
