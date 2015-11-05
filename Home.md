@@ -1,6 +1,6 @@
 # 410 Agile Development Wiki
 ### How To Use GitHub
-* [[HowTo|HowTo]]    
+* [[HowTo|HowTo]]      
 ### IMPORTANT
 **You MUST click build before you can run the project!!**
 ### Class Emails
