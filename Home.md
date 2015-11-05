@@ -10,6 +10,7 @@
 ### Packages
 These are the packages within the project.
 
+* [[Fact|Fact]]
 * [[FileReader|FileReader]]
 * [[Main|Main]]
 * [[TestHarness|agilenlp.TestHarness]]
