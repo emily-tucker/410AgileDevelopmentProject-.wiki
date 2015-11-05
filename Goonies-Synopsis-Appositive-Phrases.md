@@ -10,7 +10,7 @@ the group eventually decides to evade the authority of Mikey's older brother
 Brandon  
 unaware that the Fratellis  
 a family of fugitives  
-the Goonies come back after the Fratellis have left and discover their criminal intents, and send Chunk  
+the Goonies come back after the Fratellis have left and discover their criminal intents    
 and send Chunk  
 the group's clumsy  
 heavy-set dreamer and teller of tall tales  
