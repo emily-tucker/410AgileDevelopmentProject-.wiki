@@ -1,4 +1,6 @@
 # 410 Agile Development Wiki  
+### IMPORTANT
+You MUST click build (it's the hammer in Netbeans) before you can run the project!!
 ### Class Emails
 [[List Of Emails|List Of Emails]]
 ### Comment Template
