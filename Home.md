@@ -10,7 +10,7 @@ These are the packages within the project.
 * [[Main|Main]]
 * [[TestHarness|TestHarness]]
 * [[Token|Token]]
-* [[resources|resources]]  
+* [[resources|resources]]
 ### Comment Template  
     /***************************************************************************
     * function(param 1, param 2)
