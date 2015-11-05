@@ -2,7 +2,8 @@
 ### IMPORTANT
 **You MUST click build before you can run the project!!**
 ### Class Emails
-[[List Of Emails|List Of Emails]]
+[[List Of Emails|List Of Emails]]  
+
 ### Packages
 These are the packages within the project.
 
