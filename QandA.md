@@ -1,2 +1,2 @@
-*[[TokensToQuestion Documentation || TokensToQuestion Documentation]]
+*[[TokensToQuestion Documentation | TokensToQuestion Documentation]]
 
