@@ -17,7 +17,7 @@ FactFactory
 * Fact newFact(Token[])
 
 FactHeapFactory
-* File f = Our_Data.ext
+* File f = Our_Data.somethingorother
 * FactHeap newHeap(Fact)
 
 QueryBuilder
@@ -52,4 +52,4 @@ Our_Data
 * Synopsis
 
 Data Condenser
-*    Takes the raw data files, merges them into one, tokenizes the data, builds facts from the synopsis, and writes these all to Our_Data from highest grossing to lowest grossing
+*    Takes the raw data files, merges them into one, tokenizes the data (Tokenizer), builds facts from the synopsis (FactBuilder), and writes these all to Our_Data from highest grossing to lowest grossing(Needs writing)
