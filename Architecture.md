@@ -6,6 +6,7 @@ This will be where I lay down my architectures for the program as it progresses.
 Token
 * type
 * data
+
 InOut
 * Scanner scan
 * QueryBuilder qb
