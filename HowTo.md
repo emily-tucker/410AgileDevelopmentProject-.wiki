@@ -1,2 +1,5 @@
-### Branching  
-A branch has been created for everyone in the class. When you "clone to desktop" you must first select your branch. **DO NOT CLONE OFF THE MASTER BECAUSE IT WILL FUCK EVERYTHING**.
+### GitHub Command Line  
+This is a tutorial on Git as a command line tool.  
+
+## Step 1 - Log into Github.com and go to emily-tucker/410AgileDevelopmentProject-  
+## Step 2 ![](https://github.com/emily-tucker/410AgileDevelopmentProject-/wiki/HowTo/)
