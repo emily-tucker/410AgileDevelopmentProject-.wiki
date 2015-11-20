@@ -22,4 +22,4 @@ The command to show the contents of the current directory is "dir".
 ## Step 5  
 Change directory to the desktop.
 The command to change directory is "cd"  
-![](http://wiki.western.edu/mcis/images/f/fa/Wiener.png)  
+![](http://wiki.western.edu/mcis/images/6/6c/ChristBlast.png)  
