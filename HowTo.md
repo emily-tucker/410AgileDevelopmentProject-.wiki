@@ -9,6 +9,7 @@ Copy the clone URL.
 ![](http://wiki.western.edu/mcis/images/e/e8/Pic100.png)  
 ## Step 3   
 Press the start button on your keyboard and type cmd.  
-![](http://wiki.western.edu/mcis/images/e/e3/Weewee.png)  
+![](http://wiki.western.edu/mcis/images/e/e3/Weewee.png)    
+
 This will open your command prompt.  
 ![](http://wiki.western.edu/mcis/images/8/80/Farts.png) 
