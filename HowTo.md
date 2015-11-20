@@ -47,3 +47,13 @@ You can check the status of what files you've changed.
 The command it "status".
 For example this is without changes:  
 ![](http://wiki.western.edu/mcis/images/2/21/Fuck.png) 
+
+And with changes:  
+![](http://wiki.western.edu/mcis/images/3/3e/Fucker.png) 
+
+## Step 11  
+Stash your changes.  
+![](http://wiki.western.edu/mcis/images/0/04/No.png) 
+
+## Step 12  
+Pop them into the master and submit a pull request.
