@@ -17,4 +17,9 @@ This will open your command prompt.
 ## Step 4  
 Look in the directory and find the desktop.  
 The command to show the contents of the current directory is "dir".
-![](http://wiki.western.edu/mcis/images/f/fa/Wiener.png)
+![](http://wiki.western.edu/mcis/images/f/fa/Wiener.png)  
+
+## Step 5  
+Change directory to the desktop.
+The command to change directory is "cd"  
+![](http://wiki.western.edu/mcis/images/f/fa/Wiener.png)  
