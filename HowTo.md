@@ -17,4 +17,4 @@ This will open your command prompt.
 ## Step 4  
 Look in the directory and find the desktop.  
 The command to show the contents of the current directory is "dir".
-![](http://wiki.western.edu/mcis/images/8/80/Farts.png)
+![](http://wiki.western.edu/mcis/images/f/fa/Wiener.png)
