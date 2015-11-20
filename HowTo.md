@@ -13,3 +13,8 @@ Press the start button on your keyboard and type cmd.
 
 This will open your command prompt.  
 ![](http://wiki.western.edu/mcis/images/8/80/Farts.png) 
+
+## Step 4  
+Look in the directory and find the desktop.  
+The command to show the contents of the current directory is "dir".
+![](http://wiki.western.edu/mcis/images/8/80/Farts.png)
