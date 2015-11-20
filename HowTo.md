@@ -28,3 +28,7 @@ The command to change directory is "cd"
 Clone the repo to your desktop.  
 Notice that because I'm on a school computer I'm using an absolute path to the git.exe but your computer may be able to just use "git" to do the same thing if it is in the $Path Variable  
 ![](http://wiki.western.edu/mcis/images/2/2a/Fucked.png)  
+
+## Step 7  
+Change directory into the project. 
+![](http://wiki.western.edu/mcis/images/5/50/Klump.png) 
