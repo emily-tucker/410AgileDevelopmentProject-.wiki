@@ -32,3 +32,18 @@ Notice that because I'm on a school computer I'm using an absolute path to the g
 ## Step 7  
 Change directory into the project. 
 ![](http://wiki.western.edu/mcis/images/5/50/Klump.png) 
+
+## Step 8  
+Checkout your branch.  
+This step essentially switches you to a different branch of the project.  
+![](http://wiki.western.edu/mcis/images/0/09/Christicles.png)  
+
+## Step 9  
+Work on the project just like you would normally.  
+If you followed these instructions the project will be on your desktop.  
+
+## Step 10  
+You can check the status of what files you've changed.  
+The command it "status".
+For example this is without changes:  
+![](http://wiki.western.edu/mcis/images/2/21/Fuck.png) 
